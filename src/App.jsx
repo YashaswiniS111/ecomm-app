@@ -1,0 +1,24 @@
+import { HashRouter, Route, Routes } from "react-router-dom"
+import Product from "./components/Product"
+import Home from "./components/Home"
+import Login from "./components/Login"
+import Cart from "./components/Cart"
+import Product1 from "./components/Product1"
+import Signup from "./components/Signup"
+function App(){
+  return(
+    <>
+    <HashRouter>
+    <Routes>
+      <Route path="/" element={<Home/>}/>
+      <Route path="/product" element={<Product/>}/>
+      <Route path="/login" element={<Login/>}/>
+      <Route path="/Cart" element={<Cart/>}/>
+      <Route path="/product1" element={<Product1/>}/>
+      <Route path="/Signup" element={<Signup/>}/>
+    </Routes>
+    </HashRouter>
+    </>
+  )
+}
+export default App
